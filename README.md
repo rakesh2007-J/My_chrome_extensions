@@ -1,5 +1,7 @@
 # My_chrome_extensions
-i create my own chrome extensions. Based on my needs. Here is a video clip shows the futures
+i create my own chrome extensions. Based on my needs. Here is a video clip shows the futures.
+
+TO SEE ALL THE FILES GO TO MASTER BRANCH.
 
 https://github.com/user-attachments/assets/df34c48d-1726-4d9f-ad93-253652ad7ca9
 
