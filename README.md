@@ -1,3 +1,11 @@
+The below video shows the futures of extensions in your chrome browser
+
+https://github.com/user-attachments/assets/202d94c9-2239-467f-885d-35ee00ba5141
+
+
+
+
+
 # 🎧 Pod Help — Live English & Hindi Podcast Assistant for YouTube
 
 **Pod Help** is a Chrome Extension (Manifest V3) that listens to **English and Hindi YouTube podcasts** in real time, highlights tough vocabulary as it's spoken, translates sentences live, and displays instant meanings in a sleek floating panel right beside the video.
