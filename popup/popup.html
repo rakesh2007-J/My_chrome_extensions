@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pod Help</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="header">
+        <div class="brand">
+          <img src="../icons/icon48.png" alt="Pod Help logo" class="logo" />
+          <div>
+            <h1>Pod Help</h1>
+            <div class="subtitle" id="statusLine">Loading…</div>
+          </div>
+        </div>
+        <label class="switch" title="Turn Pod Help on or off">
+          <input type="checkbox" id="enabledToggle" />
+          <span class="slider"></span>
+        </label>
+      </header>
+
+      <section class="stats">
+        <div class="stat">
+          <div class="stat-val accent" id="statCaught">0</div>
+          <div class="stat-label">Caught Live</div>
+        </div>
+        <div class="stat">
+          <div class="stat-val" id="statHistory">0</div>
+          <div class="stat-label">Cached Live</div>
+        </div>
+        <div class="stat">
+          <div class="stat-val teal" id="statSaved">0</div>
+          <div class="stat-label">Saved</div>
+        </div>
+      </section>
+
+      <section class="controls">
+        <div class="control-row">
+          <div class="control-info">
+            <div class="control-title">Language Mode</div>
+            <div class="control-desc">Auto-detects English or Hindi</div>
+          </div>
+          <select id="languageSelect" class="select">
+            <option value="auto">Auto (EN / HI)</option>
+            <option value="hi">हिन्दी → EN</option>
+            <option value="en">English Only</option>
+          </select>
+        </div>
+
+        <label class="control-row clickable">
+          <div class="control-info">
+            <div class="control-title">Live Translation Mode</div>
+            <div class="control-desc">Translate spoken lines EN ⇄ HI</div>
+          </div>
+          <input type="checkbox" id="liveTranslateToggle" class="mini-check" />
+        </label>
+
+        <div class="control-row">
+          <div class="control-info">
+            <div class="control-title">Word Sensitivity</div>
+            <div class="control-desc">How tough a word must be</div>
+          </div>
+          <select id="sensitivitySelect" class="select">
+            <option value="strict">Strict (Rarest)</option>
+            <option value="balanced">Balanced</option>
+            <option value="broad">Broad (More)</option>
+          </select>
+        </div>
+
+        <label class="control-row clickable">
+          <div class="control-info">
+            <div class="control-title">Live Transcript Ticker</div>
+            <div class="control-desc">Show spoken line & highlight words</div>
+          </div>
+          <input type="checkbox" id="tickerToggle" class="mini-check" />
+        </label>
+
+        <label class="control-row clickable">
+          <div class="control-info">
+            <div class="control-title">Toast Peeks When Minimized</div>
+            <div class="control-desc">Brief pop-up card for new terms</div>
+          </div>
+          <input type="checkbox" id="toastToggle" class="mini-check" />
+        </label>
+      </section>
+
+      <section class="actions">
+        <button class="btn primary" id="showPanelBtn">Open Live Pop-up on YouTube</button>
+        <div class="btn-row">
+          <button class="btn secondary" id="micBtn">🎙 Mic Listen</button>
+          <button class="btn secondary" id="openHistoryBtn">🌐 Live History</button>
+        </div>
+      </section>
+
+      <footer class="footer">
+        <span>Auto EN / हिन्दी · Live Translation</span>
+        <span class="ver">v3.2</span>
+      </footer>
+    </div>
+
+    <script src="popup.js"></script>
+  </body>
+</html>

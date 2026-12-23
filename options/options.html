@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pod Help — Live Lookup History (EN & हिन्दी)</title>
+    <link rel="stylesheet" href="options.css" />
+  </head>
+  <body>
+    <div class="page">
+      <header class="topbar">
+        <div class="brand">
+          <img src="../icons/icon48.png" alt="Pod Help" class="logo" />
+          <div>
+            <h1>Pod Help Live History (English & हिन्दी)</h1>
+            <p>Every English or Hindi word fetched live with translation, pronunciation, and real meaning — zero hardcoded dictionary.</p>
+          </div>
+        </div>
+        <div class="top-actions">
+          <button class="btn secondary" id="exportBtn">Export JSON</button>
+          <button class="btn secondary" id="clearAllBtn">Clear History</button>
+        </div>
+      </header>
+
+      <section class="add-card">
+        <div class="add-card-head">
+          <h2>Instant Live Word Lookup (Auto EN / हिन्दी)</h2>
+        </div>
+        <form id="lookupForm" class="form-grid" style="grid-template-columns: 1fr auto;">
+          <input
+            type="text"
+            id="lookupInput"
+            placeholder="Type any English or Hindi word (e.g. अर्थव्यवस्था, संविधान, ubiquitous, EBITDA)…"
+            required
+          />
+          <button type="submit" class="btn primary">Translate & Define</button>
+        </form>
+      </section>
+
+      <section class="stats-bar">
+        <div class="stat-pill"><strong id="statTotal">0</strong> Words Looked Up Live</div>
+        <div class="stat-pill"><strong id="statHindi">0</strong> हिन्दी Words</div>
+        <div class="stat-pill"><strong id="statSaved">0</strong> Bookmarked</div>
+      </section>
+
+      <section class="toolbar" style="grid-template-columns: 1fr auto auto;">
+        <input type="text" id="searchInput" class="search" placeholder="Filter English or Hindi words, translations, or meanings…" />
+        <select id="langFilter" class="select">
+          <option value="All">All Languages</option>
+          <option value="hi">हिन्दी Only</option>
+          <option value="en">English Only</option>
+        </select>
+        <select id="scopeFilter" class="select">
+          <option value="All">All History</option>
+          <option value="Saved">Bookmarked Only</option>
+        </select>
+      </section>
+
+      <div class="result-meta" id="resultMeta"></div>
+
+      <main class="grid" id="termsGrid"></main>
+
+      <div class="toast hidden" id="toast"></div>
+    </div>
+
+    <script src="options.js"></script>
+  </body>
+</html>
